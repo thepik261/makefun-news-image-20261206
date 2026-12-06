@@ -412,7 +412,7 @@ col_w = (CW - 24) // 2
 for cx, kicker, head, deck, art in (
     (MX, "PAKISTAN  •  REKO DIQ", "EIGHT HOSTAGES DEAD AS MINE SIEGE ENDS",
      "Pakistan says all gunmen are killed after the assault on the "
-     "copper mine camp. Australians and South Africans are among the dead.",
+     "copper mine camp. An Australian and South Africans are among the dead.",
      draw_mine_art),
     (MX + col_w + 24, "CHINA  •  FUJIAN", "26 KILLED IN TUNNEL BLAZE",
      "A truck catches fire inside an expressway tunnel and fills it "
